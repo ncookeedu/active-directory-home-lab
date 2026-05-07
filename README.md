@@ -2,7 +2,7 @@
 
 ## Objective
 
-Build a small Windows domain to simulate a corporate IT environment and practice common help desk and junior system administrator tasks such as user management, domain authentication, DNS troubleshooting, and centralized policy enforcement.
+Build a small Windows domain to simulate a corporate IT environment and practice common help desk and system administrator tasks such as user management, domain authentication, DNS troubleshooting, and centralized policy enforcement.
 
 The goal of this lab was to gain hands-on experience with how Active Directory environments are deployed and managed in real organizations. The project focuses on identity management, network configuration, and troubleshooting common issues encountered when deploying a Windows domain.
 
